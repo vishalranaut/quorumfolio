@@ -1,0 +1,30 @@
+{
+  "threshold": 3,
+  "voters": [
+    {
+      "id": "a",
+      "domain": "east",
+      "weight": 1
+    },
+    {
+      "id": "b",
+      "domain": "east",
+      "weight": 1
+    },
+    {
+      "id": "c",
+      "domain": "west",
+      "weight": 2
+    },
+    {
+      "id": "d",
+      "domain": "north",
+      "weight": 1
+    }
+  ],
+  "outages": {
+    "east": 0.1,
+    "west": 0.2,
+    "north": 0.05
+  }
+}
